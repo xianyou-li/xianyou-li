@@ -1,71 +1,26 @@
-<div align="center">
+<p align="center"><img src="./west-lake.png" width="100%" alt="Xianyou Li · Software Engineering at Zhejiang University of Technology · Hangzhou, China"></p>
 
-# Hi 👋, I'm Xianyou Li
+**你好，我是 Xianyou 👋** 我在浙江工业大学读软件工程，喜欢做网页交互，最近在学 Python、C++ 和深度学习。
 
-![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Exploring+Artificial+Intelligence;Learning+by+Building+Projects)
+I build interactive web pages in Hangzhou and study how large language models work.
 
-<img src="https://komarev.com/ghpvc/?username=xianyou-li&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+## Featured projects · 精选项目
 
-</div>
+<p align="center">
+  <a href="https://github.com/xianyou-li/html-css"><img src="./diamond-egg.png" width="49%" alt="DiamondEgg · Sign-in page built with HTML, CSS and JavaScript"></a>
+  <a href="https://github.com/xianyou-li/Valheim-terraria"><img src="./pixel-saga.png" width="49%" alt="Valheim-terraria · Pixel Saga · TypeScript and Vite"></a>
+</p>
 
-🎓 Software Engineering Student @ Zhejiang University of Technology
+- **[DiamondEgg](https://github.com/xianyou-li/html-css)** · 登录页交互练习。用 CSS 实现漂浮的背景光斑和输入框报错时的抖动效果。
+- **[Valheim-terraria](https://github.com/xianyou-li/Valheim-terraria)** · 《英灵神殿》像素风网页项目，使用 TypeScript 和 Vite 搭建前端。
 
-🌱 Learning Python, C++ and Artificial Intelligence
+## GitHub activity · 开源足迹
 
-🚀 Exploring LLMs, Deep Learning and Open Source
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=xianyou-li&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0b1e35&amp;title_color=80e4d4&amp;icon_color=80e4d4&amp;text_color=d1e5fa&amp;border_radius=12&amp;disable_animations=true&amp;card_width=470" alt="Xianyou Li’s GitHub activity">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xianyou-li&amp;layout=compact&amp;hide_border=true&amp;bg_color=0b1e35&amp;title_color=80e4d4&amp;text_color=d1e5fa&amp;border_radius=12&amp;disable_animations=true&amp;card_width=337" alt="Most-used languages across my public repositories">
+</p>
 
----
-
-## 👨‍💻 About Me
-
-- 🎓 Undergraduate student at Zhejiang University of Technology
-- 💻 Interested in Artificial Intelligence and Software Development
-- 🌱 Learning programming and computer science fundamentals
-- 🎯 Working towards building meaningful projects
-
-## 🛠️ Languages & Tools
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## 📌 Featured Projects
-
-<div align="center">
-  <a href="https://github.com/xianyou-li/xianyou-li">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=xianyou-li&repo=xianyou-li&theme=tokyonight&hide_border=true" alt="xianyou-li" />
-  </a>
-</div>
-
-- 🛠️ [Valheim-terraria](https://github.com/xianyou-li/Valheim-terraria) — A front-end project built with TypeScript and Vite.
-- 🌐 [HTML & CSS](https://github.com/xianyou-li/html-css) — Practice pages for learning HTML and CSS.
-- 🤖 AI Projects — Coming Soon
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=xianyou-li&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xianyou-li&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=xianyou-li&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xianyou-li&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
-</div>
-
-<!--LAST_UPDATED-->⏰ Last updated: —<!--/LAST_UPDATED-->
-
----
-
-⭐ Thanks for visiting my profile!
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
+<p align="center">
+  <a href="https://github.com/xianyou-li?tab=repositories">All repositories · 全部仓库 →</a>
+</p>
