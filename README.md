@@ -4,6 +4,14 @@
 
 I build interactive web pages in Hangzhou and study how large language models work.
 
+## Tech stack · 技术栈
+
+<p align="center">
+  <img src="./stack/languages.svg" alt="Python · C++ · JavaScript">
+  <img src="./stack/web.svg" alt="HTML5 · CSS3">
+  <img src="./stack/tools.svg" alt="Git · GitHub">
+</p>
+
 ## Featured projects · 精选项目
 
 <p align="center">
