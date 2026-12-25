@@ -41,7 +41,8 @@
   </a>
 </div>
 
-- 🔭 Personal Projects — Coming Soon
+- 🛠️ [Valheim-terraria](https://github.com/xianyou-li/Valheim-terraria) — A front-end project built with TypeScript and Vite.
+- 🌐 [HTML & CSS](https://github.com/xianyou-li/html-css) — Practice pages for learning HTML and CSS.
 - 🤖 AI Projects — Coming Soon
 
 ## 📊 GitHub Stats
